@@ -11,7 +11,7 @@ export const MAYAR_PAYMENT_GUIDE: MayarGuideSlide[] = [
   },
   {
     image: '/01-daftar-akun.png',
-    caption: 'Daftar akun dulu di member.jurnalmengajar.web.id — gratis pakai, selama 30 hari.',
+    caption: 'Daftar akun dulu di member.jurnalmengajar.web.id — gratis pakai, 30 hari sejak jurnal pertama.',
   },
   {
     image: '/02-jalur-web.png',

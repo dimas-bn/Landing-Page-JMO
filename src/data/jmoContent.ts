@@ -12,8 +12,8 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: 'trial',
     name: 'Trial 30 Hari',
     price: 'Gratis',
-    period: 'selama 30 hari',
-    description: 'Coba gratis tanpa komitmen, untuk merasakan kemudahan mencatat Materi KBM dan Presensi.',
+    period: 'selama 30 hari sejak jurnal pertama',
+    description: 'Coba gratis tanpa komitmen, untuk merasakan kemudahan mencatat Materi KBM dan Presensi. Masa trial 30 hari dihitung sejak jurnal pertama Anda.',
     features: [
       'Akses penuh semua fitur Jurnal Mengajar Online',
       'Kelola Kelas, Siswa, dan Jadwal, Tanpa Batas',
