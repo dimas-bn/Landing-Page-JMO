@@ -71,13 +71,13 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: 'tahunan',
     name: 'Paket Tahunan',
     badge: 'Paling Praktis & Favorit Guru',
-    price: 'Rp200.000',
+    price: 'Rp150.000',
     originalPrice: 'Rp400.000',
     period: '/ tahun (12 bulan)',
-    description: 'Hemat 17% dibanding Paket Bulanan juga — bedanya, cukup 1x bayar untuk 1 Tahun Ajaran penuh.',
+    description: 'Hanya setara Rp12.500/bulan — hemat 37% dibanding Paket Bulanan, dan lebih murah daripada 2x Paket Semester. Cukup 1x bayar untuk 1 Tahun Ajaran penuh.',
     features: [
       'Semua Fitur Paket Semester',
-      'Setara 10 bulan harga Bulanan — hemat 2 bulan',
+      'Setara 7,5 bulan harga Bulanan — hemat 4,5 bulan',
       'Masa aktif 365 hari penuh, tanpa repot perpanjangan',
       'Prioritas bantuan teknis di Grup Telegram',
       'Akses awal ke fitur-fitur versi terbaru',
@@ -304,7 +304,7 @@ export const FAQS: FAQItem[] = [
     id: 'faq-7',
     category: 'pembelian',
     question: 'Apa perbedaan Paket Bulanan, Semester, dan Tahunan?',
-    answer: 'Paket Bulanan (Rp20.000) fleksibel dan diperpanjang tiap bulan. Paket Semester (Rp100.000) berlaku 6 bulan — setara 5 bulan harga Bulanan, pas untuk 1 semester ajaran. Paket Tahunan (Rp200.000) berlaku 12 bulan — setara 10 bulan harga Bulanan, pilihan paling praktis untuk komitmen 1 tahun penuh.'
+    answer: 'Paket Bulanan (Rp20.000) fleksibel dan diperpanjang tiap bulan. Paket Semester (Rp100.000) berlaku 6 bulan — setara 5 bulan harga Bulanan, pas untuk 1 semester ajaran. Paket Tahunan (Rp150.000) berlaku 12 bulan — setara 7,5 bulan harga Bulanan dan lebih hemat Rp50.000 dibanding 2x Paket Semester, pilihan paling hemat & praktis untuk komitmen 1 tahun penuh.'
   },
   {
     id: 'faq-8',

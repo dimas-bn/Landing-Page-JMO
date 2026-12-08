@@ -72,7 +72,7 @@ export const ONBOARDING_SIMPLE = {
     { name: 'Trial', price: 'Gratis, 30 hari' },
     { name: 'Bulanan', price: 'Rp20.000' },
     { name: 'Semester', price: 'Rp100.000' },
-    { name: 'Tahunan', price: 'Rp200.000', highlight: 'Paling banyak dipilih' },
+    { name: 'Tahunan', price: 'Rp150.000', highlight: 'Paling banyak dipilih' },
   ],
   referralNote:
     'Pengguna Paket Tahunan bisa ikut program referral — dapat komisi tiap kali ada rekan guru yang berlangganan lewat link mereka.',
@@ -193,7 +193,7 @@ export const ONBOARDING_DETAILED = {
       number: '13',
       title: 'Trial, Paket, dan Akses',
       points: [
-        'Paket: Trial (gratis, 30 hari), Bulanan (Rp20.000), Semester (Rp100.000), Tahunan (Rp200.000, paling banyak dipilih). Paket Lifetime untuk sementara ditiadakan sampai batas waktu yang belum ditentukan.',
+        'Paket: Trial (gratis, 30 hari), Bulanan (Rp20.000), Semester (Rp100.000), Tahunan (Rp150.000, paling banyak dipilih). Paket Lifetime untuk sementara ditiadakan sampai batas waktu yang belum ditentukan.',
         'Saat trial/paket habis, akses dikunci lewat overlay penuh layar yang mengarahkan ke halaman pembelian — bukan cuma peringatan, aplikasi benar-benar tidak bisa dipakai sampai diperpanjang.',
         '**Program Partner (afiliasi)** — khusus pengguna Paket Tahunan: dapat link referral sendiri, dan komisi tiap ada guru lain yang berlangganan Paket Tahunan lewat link tersebut.',
       ],
