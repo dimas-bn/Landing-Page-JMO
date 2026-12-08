@@ -31,7 +31,6 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: 'bulanan',
     name: 'Paket Bulanan',
     price: 'Rp20.000',
-    originalPrice: 'Rp40.000',
     period: '/ bulan',
     description: 'Sangat terjangkau dan fleksibel, cocok untuk guru yang ingin mencoba per bulan.',
     features: [
@@ -51,7 +50,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: 'semester',
     name: 'Paket Semester',
     price: 'Rp100.000',
-    originalPrice: 'Rp200.000',
+    originalPrice: 'Rp120.000',
     period: '/ semester (6 bulan)',
     description: 'Hanya setara Rp16.700/bulan. Pas untuk 1 semester penuh tanpa mikir perpanjangan tiap bulan.',
     features: [
@@ -72,7 +71,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     name: 'Paket Tahunan',
     badge: 'Paling Praktis & Favorit Guru',
     price: 'Rp150.000',
-    originalPrice: 'Rp400.000',
+    originalPrice: 'Rp240.000',
     period: '/ tahun (12 bulan)',
     description: 'Hanya setara Rp12.500/bulan — hemat 37% dibanding Paket Bulanan, dan lebih murah daripada 2x Paket Semester. Cukup 1x bayar untuk 1 Tahun Ajaran penuh.',
     features: [
