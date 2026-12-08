@@ -309,13 +309,13 @@ export const FAQS: FAQItem[] = [
     id: 'faq-8',
     category: 'pembelian',
     question: 'Saya lagi pakai Paket Bulanan/Semester, mau ganti ke paket lain, gimana caranya?',
-    answer: 'Tinggal beli paket yang diinginkan seperti biasa, pakai EMAIL YANG SAMA dengan akun Anda. Setelah pembayaran berhasil, sistem otomatis mengganti paket Anda dan menghitung masa aktif baru mulai dari SAAT PEMBAYARAN itu (bukan ditambahkan ke sisa masa aktif paket lama).'
+    answer: 'Tinggal beli paket yang diinginkan seperti biasa, pakai EMAIL YANG SAMA dengan akun Anda. Setelah pembayaran berhasil, sistem otomatis mengganti paket Anda dan menambahkan masa aktif paket baru ke sisa masa aktif paket lama Anda, jadi tidak ada hari yang terbuang. Khusus sisa masa Trial, masa aktif paket baru dihitung mulai dari saat pembayaran.'
   },
   {
     id: 'faq-9',
     category: 'pembelian',
     question: 'Kalau saya beli paket baru sebelum paket lama habis, sisa harinya hangus?',
-    answer: 'Ya, masa aktif tidak terakumulasi — pembelian baru akan menghitung ulang masa aktif dari tanggal pembayaran terbaru. Supaya tidak ada sisa masa aktif yang terbuang, sebaiknya beli/perpanjang paket saat mendekati tanggal berakhir, bukan jauh-jauh hari sebelumnya.'
+    answer: 'Tidak hangus. Jika paket berbayar Anda masih aktif, masa aktif paket baru ditambahkan di belakang sisa masa aktif yang ada, jadi Anda boleh memperpanjang kapan saja tanpa rugi hari. Satu pengecualian: sisa masa Trial gratis tidak ikut ditambahkan, karena masa aktif paket pertama Anda dihitung mulai dari tanggal pembayaran.'
   }
 ];
 
