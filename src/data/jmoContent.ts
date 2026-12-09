@@ -31,7 +31,6 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: 'bulanan',
     name: 'Paket Bulanan',
     price: 'Rp20.000',
-    originalPrice: 'Rp40.000',
     period: '/ bulan',
     description: 'Sangat terjangkau dan fleksibel, cocok untuk guru yang ingin mencoba per bulan.',
     features: [
@@ -51,7 +50,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: 'semester',
     name: 'Paket Semester',
     price: 'Rp100.000',
-    originalPrice: 'Rp200.000',
+    originalPrice: 'Rp120.000',
     period: '/ semester (6 bulan)',
     description: 'Hanya setara Rp16.700/bulan. Pas untuk 1 semester penuh tanpa mikir perpanjangan tiap bulan.',
     features: [
@@ -71,13 +70,13 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: 'tahunan',
     name: 'Paket Tahunan',
     badge: 'Paling Praktis & Favorit Guru',
-    price: 'Rp200.000',
-    originalPrice: 'Rp400.000',
+    price: 'Rp150.000',
+    originalPrice: 'Rp240.000',
     period: '/ tahun (12 bulan)',
-    description: 'Hemat 17% dibanding Paket Bulanan juga — bedanya, cukup 1x bayar untuk 1 Tahun Ajaran penuh.',
+    description: 'Hanya setara Rp12.500/bulan — hemat 37% dibanding Paket Bulanan, dan lebih murah daripada 2x Paket Semester. Cukup 1x bayar untuk 1 Tahun Ajaran penuh.',
     features: [
       'Semua Fitur Paket Semester',
-      'Setara 10 bulan harga Bulanan — hemat 2 bulan',
+      'Setara 7,5 bulan harga Bulanan — hemat 4,5 bulan',
       'Masa aktif 365 hari penuh, tanpa repot perpanjangan',
       'Prioritas bantuan teknis di Grup Telegram',
       'Akses awal ke fitur-fitur versi terbaru',
@@ -304,19 +303,19 @@ export const FAQS: FAQItem[] = [
     id: 'faq-7',
     category: 'pembelian',
     question: 'Apa perbedaan Paket Bulanan, Semester, dan Tahunan?',
-    answer: 'Paket Bulanan (Rp20.000) fleksibel dan diperpanjang tiap bulan. Paket Semester (Rp100.000) berlaku 6 bulan — setara 5 bulan harga Bulanan, pas untuk 1 semester ajaran. Paket Tahunan (Rp200.000) berlaku 12 bulan — setara 10 bulan harga Bulanan, pilihan paling praktis untuk komitmen 1 tahun penuh.'
+    answer: 'Paket Bulanan (Rp20.000) fleksibel dan diperpanjang tiap bulan. Paket Semester (Rp100.000) berlaku 6 bulan — setara 5 bulan harga Bulanan, pas untuk 1 semester ajaran. Paket Tahunan (Rp150.000) berlaku 12 bulan — setara 7,5 bulan harga Bulanan dan lebih hemat Rp50.000 dibanding 2x Paket Semester, pilihan paling hemat & praktis untuk komitmen 1 tahun penuh.'
   },
   {
     id: 'faq-8',
     category: 'pembelian',
     question: 'Saya lagi pakai Paket Bulanan/Semester, mau ganti ke paket lain, gimana caranya?',
-    answer: 'Tinggal beli paket yang diinginkan seperti biasa, pakai EMAIL YANG SAMA dengan akun Anda. Setelah pembayaran berhasil, sistem otomatis mengganti paket Anda dan menghitung masa aktif baru mulai dari SAAT PEMBAYARAN itu (bukan ditambahkan ke sisa masa aktif paket lama).'
+    answer: 'Tinggal beli paket yang diinginkan seperti biasa, pakai EMAIL YANG SAMA dengan akun Anda. Setelah pembayaran berhasil, sistem otomatis mengganti paket Anda, dan masa aktif paket baru DITAMBAHKAN ke sisa masa aktif paket lama — jadi tidak ada hari yang hilang.'
   },
   {
     id: 'faq-9',
     category: 'pembelian',
     question: 'Kalau saya beli paket baru sebelum paket lama habis, sisa harinya hangus?',
-    answer: 'Ya, masa aktif tidak terakumulasi — pembelian baru akan menghitung ulang masa aktif dari tanggal pembayaran terbaru. Supaya tidak ada sisa masa aktif yang terbuang, sebaiknya beli/perpanjang paket saat mendekati tanggal berakhir, bukan jauh-jauh hari sebelumnya.'
+    answer: 'Tidak. Selama paket berbayar Anda masih aktif, masa aktif pembelian baru ditambahkan ke sisa masa aktif yang ada — jadi aman memperpanjang kapan saja. Khusus masa Trial, paket berbayar dihitung mulai dari tanggal pembayaran.'
   }
 ];
 
