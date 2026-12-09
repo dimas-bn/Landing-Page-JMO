@@ -14,7 +14,7 @@ export const PROMO_BANNER = {
 //    Banner baru tampil jika `code` diisi (samakan dengan kode diskon di Mayar).
 export const PROMO_BULANAN = {
   persen: 10,
-  code: '', // <- ISI kode diskon Mayar, mis. 'AWALBULAN'. Kosong = banner tidak tampil.
+  code: 'GAJIAN', // kode diskon di Mayar (kuota 99/bulan, dibuat per bulan)
   hariMulai: 1,
   hariAkhir: 5,
   mulaiDari: '2027-01-01T00:00:00+07:00',
