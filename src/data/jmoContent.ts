@@ -11,16 +11,18 @@ export const PROMO_BANNER = {
 };
 
 // 2) Promo rutin awal bulan: aktif tiap tanggal hariMulai–hariAkhir (WIB), mulai bulan mulaiDari.
-//    Banner baru tampil jika `code` diisi (samakan dengan kode diskon di Mayar).
+//    Kode otomatis = singkatan bulan + tahun (JAN2027, FEB2027, ...) - buat kupon dengan kode itu di Mayar tiap bulan.
 export const PROMO_BULANAN = {
   persen: 10,
-  code: 'GAJIAN', // kode diskon di Mayar (kuota 99/bulan, dibuat per bulan)
+  aktif: true, // false = matikan promo rutin (mis. bulan ini kupon Mayar belum dibuat)
+  // Kode kupon di Mayar mengikuti pola singkatan bulan + tahun: JAN2027, FEB2027, MAR2027, dst.
   hariMulai: 1,
   hariAkhir: 5,
   mulaiDari: '2027-01-01T00:00:00+07:00',
   ctaHref: '#harga',
 };
 
+const SINGKAT_BULAN = ['JAN', 'FEB', 'MAR', 'APR', 'MEI', 'JUN', 'JUL', 'AGU', 'SEP', 'OKT', 'NOV', 'DES'];
 const NAMA_BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
 
 /** Promo yang sedang berlaku saat ini (atau null). Waktu dihitung dalam WIB. */
@@ -29,13 +31,13 @@ export const getPromoAktif = (now: number = Date.now()) => {
     return { text: PROMO_BANNER.text, code: PROMO_BANNER.code, ctaHref: PROMO_BANNER.ctaHref };
   }
   const b = PROMO_BULANAN;
-  if (b.code && now >= new Date(b.mulaiDari).getTime()) {
+  if (b.aktif && now >= new Date(b.mulaiDari).getTime()) {
     const wib = new Date(now + 7 * 3600 * 1000);
     const tgl = wib.getUTCDate();
     if (tgl >= b.hariMulai && tgl <= b.hariAkhir) {
       return {
         text: `Promo Awal Bulan: Diskon ${b.persen}% semua paket, ${b.hariMulai}–${b.hariAkhir} ${NAMA_BULAN[wib.getUTCMonth()]} ${wib.getUTCFullYear()}`,
-        code: b.code,
+        code: `${SINGKAT_BULAN[wib.getUTCMonth()]}${wib.getUTCFullYear()}`,
         ctaHref: b.ctaHref,
       };
     }
