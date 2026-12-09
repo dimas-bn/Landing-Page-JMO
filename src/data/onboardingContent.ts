@@ -57,6 +57,14 @@ export const ONBOARDING_SIMPLE = {
       desc: 'Tiap kelas dapat QR code sendiri; siswa atau wali tinggal scan pakai HP untuk lihat poin kelasnya, tanpa perlu login.',
     },
     {
+      title: 'Cetak Jurnal Mengajar (PDF)',
+      desc: 'Seluruh jurnal satu semester jadi lembar "Jurnal Mengajar Guru" siap tanda tangan — bisa dipakai sebagai bukti dukung E-Kinerja.',
+    },
+    {
+      title: 'Tampilan sesuai selera',
+      desc: 'Menu bisa dipindah ke bawah, tab favorit bisa disematkan ke depan, dan ukuran huruf bisa diatur.',
+    },
+    {
       title: 'Backup lengkap sekali klik',
       desc: 'Semua data (kelas, siswa, jadwal, jurnal, nilai, catatan) bisa diunduh jadi satu file Excel kapan saja, buat jaga-jaga milik sendiri.',
     },
@@ -102,7 +110,8 @@ export const ONBOARDING_DETAILED = {
       points: [
         'Daftar semua jurnal yang pernah diisi, difilter per kelas dan per semester.',
         '**Mode Arsip** — jurnal dari semester lama dipindah ke tabel arsip terpisah supaya data aktif tetap ringan, tapi riwayat lama tetap bisa dibuka.',
-        'Cetak langsung dari browser, atau ekspor ke Excel — per kelas atau semua data sekaligus.',
+        'Cetak langsung dari browser, atau ekspor ke Excel — per kelas atau semua data sekaligus (satu baris per jurnal, lengkap dengan jumlah hadir & keterangan siswa tidak hadir).',
+        '**Cetak Jurnal Mengajar (PDF)** — seluruh jurnal semester aktif disusun jadi lembar "Jurnal Mengajar Guru" dengan identitas, margin jilid, dan blok tanda tangan. Bisa dipakai sebagai bukti dukung E-Kinerja.',
       ],
     },
     {
@@ -128,6 +137,7 @@ export const ONBOARDING_DETAILED = {
       title: 'Daftar Nilai',
       points: [
         'Tabel rekap semua nilai siswa dalam satu kelas, satu baris per siswa, satu kolom per jenis penilaian — untuk melihat gambaran lengkap tanpa buka satu-satu.',
+        'Di laptop/PC tampil lebar seperti spreadsheet, dengan judul kolom yang tetap terlihat saat di-scroll.',
       ],
     },
     {
@@ -178,6 +188,8 @@ export const ONBOARDING_DETAILED = {
       title: 'Setup (Kelas, Siswa, Jadwal)',
       points: [
         'Pengaturan dasar sebelum jurnal bisa diisi: daftar kelas, daftar siswa per kelas (dengan nomor presensi), dan jadwal mengajar.',
+        '**Kartu 👋 "Mulai di sini"** untuk guru baru — bisa mencoba dengan data contoh, lalu tempel daftar nama siswa atau upload file Excel/CSV.',
+        'Kelas paralel bisa diduplikasi sekali klik; nama kelas & mapel bisa diedit kalau salah ketik (dengan konfirmasi supaya riwayat tidak tercampur).',
         'Termasuk alur pindah ke semester/tahun ajaran baru.',
       ],
     },
@@ -193,6 +205,8 @@ export const ONBOARDING_DETAILED = {
       number: '13',
       title: 'Trial, Paket, dan Akses',
       points: [
+        'Masa Trial 30 hari dihitung sejak jurnal pertama diisi, bukan sejak mendaftar.',
+        'Perpanjangan saat paket berbayar masih aktif ditambahkan ke sisa masa aktif — tidak ada hari yang hangus.',
         'Paket: Trial (gratis, 30 hari), Bulanan (Rp20.000), Semester (Rp100.000), Tahunan (Rp150.000, paling banyak dipilih). Paket Lifetime untuk sementara ditiadakan sampai batas waktu yang belum ditentukan.',
         'Saat trial/paket habis, akses dikunci lewat overlay penuh layar yang mengarahkan ke halaman pembelian — bukan cuma peringatan, aplikasi benar-benar tidak bisa dipakai sampai diperpanjang.',
         '**Program Partner (afiliasi)** — khusus pengguna Paket Tahunan: dapat link referral sendiri, dan komisi tiap ada guru lain yang berlangganan Paket Tahunan lewat link tersebut.',
@@ -213,6 +227,24 @@ export const ONBOARDING_DETAILED = {
       points: [
         'Tombol "Download Semua Data Saya (Backup Lengkap)" mengekspor seluruh data milik guru ke satu file Excel dengan 6 sheet terpisah: Kelas, Siswa, Jadwal, Jurnal & Absensi, Nilai, dan Catatan Persiapan.',
         'Gunanya supaya guru tidak sepenuhnya bergantung ke server — data penting bisa disimpan sendiri kapan saja, tanpa perlu minta ke admin.',
+      ],
+    },
+    {
+      number: '16',
+      title: 'Pengingat & Backup via Email',
+      points: [
+        'Pengingat email otomatis sore hari (Senin–Sabtu) jika ada jurnal hari itu yang belum diisi.',
+        'Rekap bulanan dikirim otomatis ke email, lengkap dengan lampiran Excel (Jurnal & Nilai).',
+        'Sebelum data arsip lama dihapus permanen, backup Excel-nya dikirim dulu ke email.',
+      ],
+    },
+    {
+      number: '17',
+      title: 'Tampilan & Kenyamanan',
+      points: [
+        '**Menu atas/bawah** — tombol ⇅ di header memindah menu ke bawah layar supaya mudah dijangkau jempol di HP.',
+        '**Sematkan tab (⭐)** — tab yang paling sering dipakai bisa dipindah ke paling depan. Pengaturan tersimpan per perangkat.',
+        '**Streak 🔥** pengisian jurnal sebagai penyemangat, dan tombol bagikan ringkasan kelas ke WhatsApp dari tab Rekap.',
       ],
     },
   ] as DetailSection[],
