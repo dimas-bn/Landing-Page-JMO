@@ -6,6 +6,7 @@ export const PromoBanner: React.FC = () => {
   const [copied, setCopied] = useState(false);
 
   if (!PROMO_BANNER.active) return null;
+  if (PROMO_BANNER.endsAt && Date.now() > new Date(PROMO_BANNER.endsAt).getTime()) return null;
 
   const handleCopyCode = async () => {
     if (!PROMO_BANNER.code) return;

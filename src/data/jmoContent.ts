@@ -4,6 +4,7 @@ export const PROMO_BANNER = {
   active: true, // ganti ke true saat ada promo, false untuk menyembunyikan (mati total, tidak ambil ruang sama sekali)
   text: 'Diskon 20% semua paket — kuota terbatas 1.000 pengguna, berlaku September – Desember 2026',
   code: 'JMO2026',
+  endsAt: '2026-12-31T23:59:59+07:00', // banner otomatis hilang setelah tanggal ini
   ctaHref: '#harga',
 };
 
