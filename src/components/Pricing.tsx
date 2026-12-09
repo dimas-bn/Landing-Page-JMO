@@ -38,7 +38,7 @@ export const Pricing: React.FC = () => {
           alt="Mayar - SimplePay"
           className="h-5 sm:h-6 w-auto bg-white rounded-[4px] px-1.5 py-0.5 flex-shrink-0"
         />
-        <span className="text-[10.5px] text-[#C08A2E] font-semibold underline underline-offset-2">
+        <span className="text-[14.5px] text-[#C08A2E] font-semibold underline underline-offset-2">
           Lihat cara bayar →
         </span>
       </button>
@@ -68,7 +68,7 @@ export const Pricing: React.FC = () => {
                 <div className="min-h-[28px] mb-2 flex items-center">
                   {plan.badge ? (
                     <span
-                      className={`inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-[4px] shadow-sm ${
+                      className={`inline-flex items-center gap-1 text-[14.5px] font-bold px-2.5 py-0.5 rounded-[4px] shadow-sm ${
                         isPopular
                           ? 'bg-[#C08A2E] text-[#1E2B22]'
                           : isLifetime
@@ -81,7 +81,7 @@ export const Pricing: React.FC = () => {
                       <span>{plan.badge}</span>
                     </span>
                   ) : (
-                    <span className="text-[11px] font-medium text-[#7C6F5E]">
+                    <span className="text-[14.5px] font-medium text-[#7C6F5E]">
                       {plan.id === 'trial' ? 'Uji Coba Langsung' : 'Langganan Fleksibel'}
                     </span>
                   )}
@@ -93,7 +93,7 @@ export const Pricing: React.FC = () => {
                 </h3>
 
                 {/* Plan Description */}
-                <p className="text-xs sm:text-[13px] text-[#6E6252] leading-relaxed mb-5 min-h-[42px]">
+                <p className="text-xs sm:text-[14.5px] text-[#6E6252] leading-relaxed mb-5 min-h-[42px]">
                   {plan.description}
                 </p>
 
@@ -110,12 +110,12 @@ export const Pricing: React.FC = () => {
                     <span className="font-serif-heading font-bold text-3xl sm:text-4xl text-[#1E2B22] tracking-tight">
                       {plan.price}
                     </span>
-                    <span className="text-xs sm:text-[13px] text-[#6E6252] font-medium break-words">
+                    <span className="text-xs sm:text-[14.5px] text-[#6E6252] font-medium break-words">
                       {plan.period}
                     </span>
                   </div>
                   {plan.highlightNote && (
-                    <span className="text-[11.5px] font-bold text-[#8A6717] block mt-1.5">
+                    <span className="text-[14.5px] font-bold text-[#8A6717] block mt-1.5">
                       ✓ {plan.highlightNote}
                     </span>
                   )}
@@ -123,11 +123,11 @@ export const Pricing: React.FC = () => {
 
                 {/* Features List */}
                 <div className="space-y-3 mb-8 flex-1">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-[#6E6252]">
+                  <div className="text-[14.5px] font-bold uppercase tracking-wider text-[#6E6252]">
                     Fitur yang didapatkan:
                   </div>
                   {plan.features.map((feat, fIdx) => (
-                    <div key={fIdx} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-[#1E2B22] leading-snug">
+                    <div key={fIdx} className="flex items-start gap-2.5 text-xs sm:text-[14.5px] text-[#1E2B22] leading-snug">
                       <div className="w-4 h-4 rounded-full bg-[#E2EBE4] text-[#2C4E3B] flex items-center justify-center shrink-0 mt-0.5">
                         <Check className="w-3 h-3 text-[#2C4E3B] stroke-[3]" />
                       </div>
@@ -139,7 +139,7 @@ export const Pricing: React.FC = () => {
                       href={plan.bonusLink.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-start gap-2.5 text-xs sm:text-[13px] font-semibold text-[#8A6717] leading-snug group/bonus"
+                      className="flex items-start gap-2.5 text-xs sm:text-[14.5px] font-semibold text-[#8A6717] leading-snug group/bonus"
                     >
                       <div className="w-4 h-4 rounded-full bg-[#F3E6C4] text-[#C08A2E] flex items-center justify-center shrink-0 mt-0.5">
                         <Star className="w-3 h-3 fill-[#C08A2E] stroke-[#C08A2E]" />
@@ -169,7 +169,7 @@ export const Pricing: React.FC = () => {
                   <span>{plan.ctaText}</span>
                   <ArrowRight className="w-4 h-4" />
                 </a>
-                <p className="text-[10.5px] text-center text-[#7C6F5E] mt-2">
+                <p className="text-[14.5px] text-center text-[#7C6F5E] mt-2">
                   {plan.id === 'trial'
                     ? 'Coba dulu, gratis · Langsung pakai'
                     : isLifetime
@@ -191,7 +191,7 @@ export const Pricing: React.FC = () => {
             </div>
             <div className="text-left">
               <div className="font-bold text-[#F6F2E4]">Pembayaran Otomatis & Aman</div>
-              <div className="text-[11.5px] text-[#A8BEAF]">Support QRIS, Virtual Account, & Bank Transfer</div>
+              <div className="text-[14.5px] text-[#A8BEAF]">Support QRIS, Virtual Account, & Bank Transfer</div>
             </div>
           </div>
 
@@ -201,7 +201,7 @@ export const Pricing: React.FC = () => {
             </div>
             <div className="text-left">
               <div className="font-bold text-[#F6F2E4]">Aktivasi Otomatis & Instan</div>
-              <div className="text-[11.5px] text-[#A8BEAF]">Bayar sekarang, akun langsung aktif dalam hitungan detik</div>
+              <div className="text-[14.5px] text-[#A8BEAF]">Bayar sekarang, akun langsung aktif dalam hitungan detik</div>
             </div>
           </div>
 
@@ -211,7 +211,7 @@ export const Pricing: React.FC = () => {
             </div>
             <div className="text-left">
               <div className="font-bold text-[#F6F2E4]">Dukungan Penuh Pengembang</div>
-              <div className="text-[11.5px] text-[#A8BEAF]">Tanya jawab & bantuan langsung di Grup Telegram</div>
+              <div className="text-[14.5px] text-[#A8BEAF]">Tanya jawab & bantuan langsung di Grup Telegram</div>
             </div>
           </div>
         </div>
@@ -246,7 +246,7 @@ export const Pricing: React.FC = () => {
               <div className="w-8 h-8 rounded-full bg-[#C08A2E] text-[#1E2B22] font-bold flex items-center justify-center mx-auto mb-2">
                 {item.step}
               </div>
-              <p className="text-[#CFE0D3] text-xs sm:text-[13px] leading-relaxed">{item.text}</p>
+              <p className="text-[#CFE0D3] text-xs sm:text-[14.5px] leading-relaxed">{item.text}</p>
             </div>
           ))}
         </div>

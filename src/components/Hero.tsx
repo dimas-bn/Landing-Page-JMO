@@ -146,7 +146,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenProjectorDemo, onOpenOnboardin
                 Jurnal Mengajar Online · Contoh Tampilan Aplikasi
               </span>
             </div>
-            <div className="text-[11px] bg-[#1E2B22] px-2 py-0.5 rounded text-[#C9D6CC] border border-[#3E6B52]">
+            <div className="text-[14.5px] bg-[#1E2B22] px-2 py-0.5 rounded text-[#C9D6CC] border border-[#3E6B52]">
               KBM Aktif: XII 1
             </div>
           </div>
@@ -156,7 +156,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenProjectorDemo, onOpenOnboardin
             {/* Date & Title */}
             <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#D8CDB0] pb-3 mb-4">
               <div>
-                <p className="text-[11px] font-semibold uppercase tracking-wider text-[#6E6252]">
+                <p className="text-[14.5px] font-semibold uppercase tracking-wider text-[#6E6252]">
                   Hari & Tanggal KBM
                 </p>
                 <h3 className="font-serif-heading font-semibold text-lg sm:text-xl text-[#2C4E3B] italic">
@@ -174,7 +174,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenProjectorDemo, onOpenOnboardin
                 <span className="shrink-0">⏰ Pengingat:</span>
                 <span className="break-words">1 kelas tersisa hari ini (XII 5 Jam 7-8).</span>
               </span>
-              <span className="shrink-0 text-[10px] font-bold text-[#8A7220] uppercase bg-[#F6F2E4] px-1.5 py-0.5 rounded border border-[#E8D98A]">
+              <span className="shrink-0 text-[14.5px] font-bold text-[#8A7220] uppercase bg-[#F6F2E4] px-1.5 py-0.5 rounded border border-[#E8D98A]">
                 Otomatis
               </span>
             </div>
@@ -187,7 +187,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenProjectorDemo, onOpenOnboardin
                 </label>
                 <button
                   onClick={handleCopy}
-                  className="text-[11px] font-semibold text-[#2C4E3B] hover:text-[#3E6B52] bg-white border border-[#B7C6CB] px-2 py-0.5 rounded-[4px] flex items-center gap-1 transition-colors cursor-pointer"
+                  className="text-[14.5px] font-semibold text-[#2C4E3B] hover:text-[#3E6B52] bg-white border border-[#B7C6CB] px-2 py-0.5 rounded-[4px] flex items-center gap-1 transition-colors cursor-pointer"
                 >
                   {copied ? <Check className="w-3 h-3 text-[#3E6B52]" /> : <Copy className="w-3 h-3" />}
                   {copied ? 'Tersalin' : 'Salin Materi'}
@@ -204,7 +204,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenProjectorDemo, onOpenOnboardin
                 <span className="text-xs font-bold text-[#1E2B22] uppercase tracking-wide">
                   Simulasi Presensi & Poin Siswa (Coba Klik!)
                 </span>
-                <span className="text-[11px] text-[#6E6252] italic">
+                <span className="text-[14.5px] text-[#6E6252] italic">
                   Presensi No. 1
                 </span>
               </div>

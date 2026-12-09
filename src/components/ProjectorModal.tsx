@@ -41,11 +41,11 @@ export const ProjectorModal: React.FC<ProjectorModalProps> = ({
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="inline-flex items-center gap-1 text-[10px] uppercase font-bold tracking-widest text-[#E6C26E] bg-[#142018] px-2 py-0.5 rounded border border-[#2C4E3B]">
+                <span className="inline-flex items-center gap-1 text-[14.5px] uppercase font-bold tracking-widest text-[#E6C26E] bg-[#142018] px-2 py-0.5 rounded border border-[#2C4E3B]">
                   <Radio className="w-3 h-3 text-[#4ea075] animate-pulse" />
                   Live Broadcast Layar Proyektor
                 </span>
-                <span className="text-[11px] text-[#A8BEAF] hidden md:inline">
+                <span className="text-[14.5px] text-[#A8BEAF] hidden md:inline">
                   Mode Tayang Siswa (Read-Only)
                 </span>
               </div>
@@ -85,7 +85,7 @@ export const ProjectorModal: React.FC<ProjectorModalProps> = ({
               <strong>Tampilan Khusus Layar Proyektor Kelas</strong>: Disorotkan ke dinding/TV, atau kirim ke grup WA, untuk memotivasi siswa. Seluruh penambahan poin & presensi diatur oleh guru dari <em>Dashboard Guru</em>.
             </span>
           </div>
-          <div className="flex items-center gap-1.5 text-[11px] text-[#C08A2E] font-semibold">
+          <div className="flex items-center gap-1.5 text-[14.5px] text-[#C08A2E] font-semibold">
             <span className="w-2 h-2 rounded-full bg-[#4ea075] animate-ping inline-block" />
             <span>Tersinkronisasi Otomatis</span>
           </div>
@@ -104,7 +104,7 @@ export const ProjectorModal: React.FC<ProjectorModalProps> = ({
                 <div className="font-semibold text-xs sm:text-base text-white truncate max-w-full">
                   {top2.name}
                 </div>
-                <div className="text-[10px] sm:text-xs text-[#A8BEAF] mb-1">Presensi No. {top2.no}</div>
+                <div className="text-[14.5px] sm:text-xs text-[#A8BEAF] mb-1">Presensi No. {top2.no}</div>
                 <div className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#142018] border border-slate-500/40 text-[#E0E7FF] font-serif-heading font-bold text-xs sm:text-sm">
                   <Star className="w-3 h-3 text-[#C08A2E] fill-[#C08A2E]" />
                   <span>{top2.points} Poin</span>
@@ -116,7 +116,7 @@ export const ProjectorModal: React.FC<ProjectorModalProps> = ({
             {/* Rank 1 - Gold (Center & Taller) */}
             {top1 && (
               <div className="bg-gradient-to-b from-[#2A4030] to-[#1C2C22] border-2 border-[#C08A2E] rounded-[10px] p-3 sm:p-5 text-center flex flex-col items-center justify-end relative shadow-xl order-2 transform -translate-y-1">
-                <div className="absolute -top-3 bg-[#C08A2E] text-[#142018] text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider shadow">
+                <div className="absolute -top-3 bg-[#C08A2E] text-[#142018] text-[14.5px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider shadow">
                   ★ Peringkat 1
                 </div>
                 <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#C08A2E] text-[#142018] font-bold flex items-center justify-center text-base sm:text-lg mb-2 shadow-lg ring-2 ring-[#F6F2E4]/40">
@@ -125,7 +125,7 @@ export const ProjectorModal: React.FC<ProjectorModalProps> = ({
                 <div className="font-bold text-sm sm:text-lg text-[#F6F2E4] truncate max-w-full">
                   {top1.name}
                 </div>
-                <div className="text-[10px] sm:text-xs text-[#C9D6CC] mb-1">Presensi No. {top1.no}</div>
+                <div className="text-[14.5px] sm:text-xs text-[#C9D6CC] mb-1">Presensi No. {top1.no}</div>
                 <div className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#142018] border border-[#C08A2E] text-[#C08A2E] font-serif-heading font-bold text-sm sm:text-base shadow">
                   <Star className="w-3.5 h-3.5 fill-[#C08A2E]" />
                   <span>{top1.points} Poin</span>
@@ -143,7 +143,7 @@ export const ProjectorModal: React.FC<ProjectorModalProps> = ({
                 <div className="font-semibold text-xs sm:text-base text-white truncate max-w-full">
                   {top3.name}
                 </div>
-                <div className="text-[10px] sm:text-xs text-[#A8BEAF] mb-1">Presensi No. {top3.no}</div>
+                <div className="text-[14.5px] sm:text-xs text-[#A8BEAF] mb-1">Presensi No. {top3.no}</div>
                 <div className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#142018] border border-[#B36A3C]/50 text-[#FDBA74] font-serif-heading font-bold text-xs sm:text-sm">
                   <Star className="w-3 h-3 text-[#B36A3C] fill-[#B36A3C]" />
                   <span>{top3.points} Poin</span>
@@ -193,7 +193,7 @@ export const ProjectorModal: React.FC<ProjectorModalProps> = ({
                       <div className="font-semibold text-sm sm:text-base truncate text-white">
                         {student.name}
                       </div>
-                      <div className="text-[11px] text-[#A8BEAF] flex items-center gap-1.5">
+                      <div className="text-[14.5px] text-[#A8BEAF] flex items-center gap-1.5">
                         <span>No. {student.no}</span>
                         <span>•</span>
                         <span className="inline-flex items-center gap-1 text-[#6EE7B7]">

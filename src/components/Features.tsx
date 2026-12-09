@@ -65,7 +65,7 @@ export const Features: React.FC = () => {
                   <div className="w-10 h-10 rounded-[6px] bg-[#2C4E3B] text-[#F6F2E4] flex items-center justify-center shadow-sm group-hover:bg-[#3E6B52] transition-colors">
                     <Icon className="w-5 h-5 text-[#C08A2E]" />
                   </div>
-                  <span className="text-[11px] font-bold text-[#6E6252] uppercase bg-[#EFEADA] px-2 py-0.5 rounded border border-[#B7C6CB]">
+                  <span className="text-[14.5px] font-bold text-[#6E6252] uppercase bg-[#EFEADA] px-2 py-0.5 rounded border border-[#B7C6CB]">
                     {f.badge}
                   </span>
                 </div>
@@ -78,7 +78,7 @@ export const Features: React.FC = () => {
                   {f.title}
                 </h3>
 
-                <p className="text-xs sm:text-[13px] text-[#1E2B22] leading-relaxed mb-4">
+                <p className="text-xs sm:text-[14.5px] text-[#1E2B22] leading-relaxed mb-4">
                   {f.description}
                 </p>
               </div>
@@ -104,7 +104,7 @@ export const Features: React.FC = () => {
           <h3 className="font-serif-heading font-semibold text-lg text-[#2C4E3B] italic mb-2">
             Fitur Baru Menyusul...
           </h3>
-          <p className="text-xs sm:text-[13px] text-[#6E6252] leading-relaxed max-w-[240px]">
+          <p className="text-xs sm:text-[14.5px] text-[#6E6252] leading-relaxed max-w-[240px]">
             JMO terus dikembangkan dari masukan guru pengguna langsung. Punya usulan fitur? Kirim lewat menu Info & Masukan di dashboard Anda.
           </p>
         </div>

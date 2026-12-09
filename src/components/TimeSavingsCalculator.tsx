@@ -54,7 +54,7 @@ export const TimeSavingsCalculator: React.FC = () => {
               onChange={e => setClassCount(Number(e.target.value))}
               className="w-full accent-[#2C4E3B] cursor-pointer"
             />
-            <div className="flex justify-between text-[10px] text-[#6E6252] mt-1">
+            <div className="flex justify-between text-[14.5px] text-[#6E6252] mt-1">
               <span>1 Kelas</span>
               <span>8 Kelas</span>
               <span>15 Kelas</span>
@@ -78,7 +78,7 @@ export const TimeSavingsCalculator: React.FC = () => {
               onChange={e => setHoursPerWeek(Number(e.target.value))}
               className="w-full accent-[#2C4E3B] cursor-pointer"
             />
-            <div className="flex justify-between text-[10px] text-[#6E6252] mt-1">
+            <div className="flex justify-between text-[14.5px] text-[#6E6252] mt-1">
               <span>6 JP</span>
               <span>24 JP</span>
               <span>40 JP</span>

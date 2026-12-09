@@ -41,7 +41,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({ isOpen, onClos
                 <BookOpen className="w-5 h-5 text-[#142018]" />
               </div>
               <div className="min-w-0">
-                <span className="inline-flex items-center gap-1 text-[10px] uppercase font-bold tracking-widest text-[#E6C26E]">
+                <span className="inline-flex items-center gap-1 text-[14.5px] uppercase font-bold tracking-widest text-[#E6C26E]">
                   Kenalan Dulu
                 </span>
                 <h3 className="font-serif-heading italic font-bold text-lg sm:text-xl md:text-2xl text-[#F6F2E4] tracking-wide truncate">
@@ -98,7 +98,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({ isOpen, onClos
               <CreditCard className="w-3.5 h-3.5" />
               Minat?
             </button>
-            <span className="hidden sm:inline text-[11px] text-[#A8BEAF] ml-auto">
+            <span className="hidden sm:inline text-[14.5px] text-[#A8BEAF] ml-auto">
               {view === 'simpel'
                 ? 'Ringkas, 1 menit baca'
                 : view === 'detail'
@@ -198,7 +198,7 @@ const SimpleView: React.FC = () => {
               <div className="text-xs sm:text-sm font-semibold text-[#2C4E3B]">{p.name}</div>
               <div className="text-sm sm:text-base font-bold">{p.price}</div>
               {p.highlight && (
-                <div className="text-[10px] text-[#C08A2E] font-semibold mt-0.5">{p.highlight}</div>
+                <div className="text-[14.5px] text-[#C08A2E] font-semibold mt-0.5">{p.highlight}</div>
               )}
             </div>
           ))}

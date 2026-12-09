@@ -163,7 +163,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D8CDB0] pb-3 mb-5">
                   <div>
-                    <span className="text-[11px] font-bold text-[#6E6252] uppercase tracking-wider">
+                    <span className="text-[14.5px] font-bold text-[#6E6252] uppercase tracking-wider">
                       Jurnal Mengajar Online
                     </span>
                     <h3 className="font-serif-heading text-lg sm:text-xl font-bold italic text-[#2C4E3B]">
@@ -173,7 +173,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
 
                   {/* Suggestion Chips */}
                   <div className="flex items-center gap-1.5 bg-[#EFEADA] p-1 rounded-[5px] border border-[#B7C6CB]">
-                    <span className="text-[10px] font-bold text-[#6E6252] uppercase px-1.5">
+                    <span className="text-[14.5px] font-bold text-[#6E6252] uppercase px-1.5">
                       Jadwal Hari Ini:
                     </span>
                     <button
@@ -286,7 +286,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
                     <h4 className="font-serif-heading font-bold italic text-sm text-[#2C4E3B]">
                       Daftar Presensi & Poin Keaktifan ({students.length} Siswa)
                     </h4>
-                    <span className="text-[11px] text-[#6E6252]">
+                    <span className="text-[14.5px] text-[#6E6252]">
                       Default poin: 3 (0-7 poin)
                     </span>
                   </div>
@@ -306,7 +306,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
                               {student.name}
                             </span>
                             {student.note && (
-                              <span className="text-[11px] text-[#B36A3C] block italic">
+                              <span className="text-[14.5px] text-[#B36A3C] block italic">
                                 Ket: {student.note}
                               </span>
                             )}
@@ -330,7 +330,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
                                   key={s.label}
                                   type="button"
                                   onClick={() => handleStatusChange(student.id, s.label as any)}
-                                  className={`text-[11px] font-semibold px-2 py-0.5 rounded-full border transition-all cursor-pointer ${
+                                  className={`text-[14.5px] font-semibold px-2 py-0.5 rounded-full border transition-all cursor-pointer ${
                                     active
                                       ? `${s.bg} text-white border-transparent shadow-xs`
                                       : 'bg-white text-[#1E2B22] border-[#B7C6CB] hover:bg-[#F6F2E4]'
@@ -345,7 +345,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
 
                           {/* Point Stepper */}
                           <div className="flex items-center gap-1 bg-[#F6F2E4] px-2 py-0.5 rounded border border-[#D8CDB0]">
-                            <span className="text-[10px] font-bold text-[#6E6252] uppercase mr-1">
+                            <span className="text-[14.5px] font-bold text-[#6E6252] uppercase mr-1">
                               Poin
                             </span>
                             <button
@@ -414,7 +414,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D8CDB0] pb-3 mb-4">
                   <div>
-                    <span className="text-[11px] font-bold text-[#6E6252] uppercase tracking-wider">
+                    <span className="text-[14.5px] font-bold text-[#6E6252] uppercase tracking-wider">
                       Pratinjau Layar Proyektor Kelas (Read-Only)
                     </span>
                     <h3 className="font-serif-heading text-lg sm:text-xl font-bold italic text-[#2C4E3B] flex items-center gap-2">
@@ -449,7 +449,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
                         Peringkat Keaktifan Siswa (Tersinkron Otomatis)
                       </span>
                     </div>
-                    <span className="text-[11px] text-[#A8BEAF] bg-[#1E2E23] px-2.5 py-0.5 rounded border border-[#2C4E3B] font-medium">
+                    <span className="text-[14.5px] text-[#A8BEAF] bg-[#1E2E23] px-2.5 py-0.5 rounded border border-[#2C4E3B] font-medium">
                       📡 Siap Sorot ke Proyektor / TV
                     </span>
                   </div>
@@ -489,7 +489,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
                             <span className="font-serif-heading text-sm font-bold text-[#C08A2E]">
                               {student.points} Poin
                             </span>
-                            <span className="text-[11px] text-[#6EE7B7]">
+                            <span className="text-[14.5px] text-[#6EE7B7]">
                               ✓ {student.status}
                             </span>
                           </div>
@@ -513,7 +513,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D8CDB0] pb-3 mb-4">
                   <div>
-                    <span className="text-[11px] font-bold text-[#6E6252] uppercase tracking-wider">
+                    <span className="text-[14.5px] font-bold text-[#6E6252] uppercase tracking-wider">
                       Laporan Administrasi Otomatis
                     </span>
                     <h3 className="font-serif-heading text-lg sm:text-xl font-bold italic text-[#2C4E3B]">
@@ -549,7 +549,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
                 <div className="overflow-x-auto bg-white border border-[#D8CDB0] rounded-[6px] shadow-sm mb-4">
                   <table className="w-full text-left text-xs border-collapse">
                     <thead>
-                      <tr className="bg-[#EFEADA] border-b border-[#D8CDB0] text-[#2C4E3B] font-bold uppercase tracking-wider text-[11px]">
+                      <tr className="bg-[#EFEADA] border-b border-[#D8CDB0] text-[#2C4E3B] font-bold uppercase tracking-wider text-[14.5px]">
                         <th className="p-2.5 text-center">No</th>
                         <th className="p-2.5">Nama Siswa</th>
                         <th className="p-2.5 text-center bg-[#E4EEE7] text-[#2C4E3B]">Hadir</th>
@@ -590,7 +590,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
               <div>
                 <div className="flex items-center justify-between border-b border-[#D8CDB0] pb-3 mb-4">
                   <div>
-                    <span className="text-[11px] font-bold text-[#6E6252] uppercase tracking-wider">
+                    <span className="text-[14.5px] font-bold text-[#6E6252] uppercase tracking-wider">
                       Setup Kilat Tanpa Ketik Satu-Satu
                     </span>
                     <h3 className="font-serif-heading text-lg sm:text-xl font-bold italic text-[#2C4E3B]">
@@ -639,7 +639,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
                             className="p-1.5 bg-[#F6F2E4] rounded flex items-center justify-between border border-[#D8CDB0]"
                           >
                             <span className="font-medium">{line}</span>
-                            <span className="text-[10px] text-[#3E6B52] font-bold">Siap Disimpan ✓</span>
+                            <span className="text-[14.5px] text-[#3E6B52] font-bold">Siap Disimpan ✓</span>
                           </div>
                         ))}
                     </div>

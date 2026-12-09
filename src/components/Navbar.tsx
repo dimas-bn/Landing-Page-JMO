@@ -20,17 +20,17 @@ export const Navbar: React.FC<NavbarProps> = () => {
               <span className="font-serif-heading font-bold italic text-lg sm:text-xl md:text-2xl tracking-wide text-[#F6F2E4] whitespace-nowrap">
                 Jurnal Mengajar
               </span>
-              <span className="text-[10px] sm:text-[11px] font-bold tracking-wider uppercase bg-[#C08A2E] text-[#1E2B22] px-1.5 py-0.5 rounded-[4px] shadow-sm shrink-0">
+              <span className="text-[14.5px] sm:text-[14.5px] font-bold tracking-wider uppercase bg-[#C08A2E] text-[#1E2B22] px-1.5 py-0.5 rounded-[4px] shadow-sm shrink-0">
                 Online
               </span>
             </div>
-            <p className="text-[11px] text-[#A8BEAF] hidden xl:block tracking-normal font-sans"> Jurnal Guru Klasik · Kemudahan Cloud Modern
+            <p className="text-[14.5px] text-[#A8BEAF] hidden xl:block tracking-normal font-sans"> Jurnal Guru Klasik · Kemudahan Cloud Modern
             </p>
           </div>
         </a>
 
         {/* Desktop / Tablet Nav Links */}
-        <nav className="hidden md:flex items-center gap-3.5 lg:gap-5 xl:gap-7 text-xs lg:text-[13.5px] font-medium text-[#CFE0D3] whitespace-nowrap">
+        <nav className="hidden md:flex items-center gap-3.5 lg:gap-5 xl:gap-7 text-xs lg:text-[14.5px] font-medium text-[#CFE0D3] whitespace-nowrap">
           <a href="#fitur" className="hover:text-white transition-colors py-1">
             Fitur Utama
           </a>

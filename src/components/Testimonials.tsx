@@ -45,7 +45,7 @@ export const Testimonials: React.FC = () => {
                   <div className="font-semibold text-xs sm:text-sm text-[#1E2B22]">
                    {t.role}
                   </div>
-                  <div className="text-[11px] text-[#6E6252]">
+                  <div className="text-[14.5px] text-[#6E6252]">
                    {t.location}
                   </div>
                 </div>

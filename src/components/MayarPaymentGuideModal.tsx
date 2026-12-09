@@ -33,7 +33,7 @@ export const MayarPaymentGuideModal: React.FC<MayarPaymentGuideModalProps> = ({ 
                 <ShieldCheck className="w-5 h-5 text-[#142018]" />
               </div>
               <div className="min-w-0">
-                <span className="inline-flex items-center gap-1 text-[10px] uppercase font-bold tracking-widest text-[#E6C26E]">
+                <span className="inline-flex items-center gap-1 text-[14.5px] uppercase font-bold tracking-widest text-[#E6C26E]">
                   Panduan Berlangganan
                 </span>
                 <h3 className="font-serif-heading italic font-bold text-lg sm:text-xl text-[#F6F2E4] tracking-wide truncate">

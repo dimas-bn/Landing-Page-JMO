@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+/* Teks lebih besar agar nyaman dibaca semua usia (guru senior) */
+@theme {
+  --text-xs: 0.9rem;
+  --text-xs--line-height: 1.5;
+  --text-sm: 1.02rem;
+  --text-sm--line-height: 1.6;
+}
+
 @layer base {
   :root {
     --ink: #1E2B22;
