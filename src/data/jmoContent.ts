@@ -1,11 +1,46 @@
 import { PricingPlan, Testimonial, FAQItem, FeatureHighlight, StudentItem } from '../types';
 
+// ===== PROMO =====
+// 1) Promo khusus (berjangka): tampil otomatis sampai endsAt, lalu hilang sendiri.
 export const PROMO_BANNER = {
-  active: true, // ganti ke true saat ada promo, false untuk menyembunyikan (mati total, tidak ambil ruang sama sekali)
+  active: true, // false = matikan promo khusus ini
   text: 'Diskon 20% semua paket — kuota terbatas 1.000 pengguna, berlaku September – Desember 2026',
   code: 'JMO2026',
-  endsAt: '2026-12-31T23:59:59+07:00', // banner otomatis hilang setelah tanggal ini
+  endsAt: '2026-12-31T23:59:59+07:00', // hilang otomatis mulai 1 Januari 2027 (WIB)
   ctaHref: '#harga',
+};
+
+// 2) Promo rutin awal bulan: aktif tiap tanggal hariMulai–hariAkhir (WIB), mulai bulan mulaiDari.
+//    Banner baru tampil jika `code` diisi (samakan dengan kode diskon di Mayar).
+export const PROMO_BULANAN = {
+  persen: 10,
+  code: '', // <- ISI kode diskon Mayar, mis. 'AWALBULAN'. Kosong = banner tidak tampil.
+  hariMulai: 1,
+  hariAkhir: 5,
+  mulaiDari: '2027-01-01T00:00:00+07:00',
+  ctaHref: '#harga',
+};
+
+const NAMA_BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+
+/** Promo yang sedang berlaku saat ini (atau null). Waktu dihitung dalam WIB. */
+export const getPromoAktif = (now: number = Date.now()) => {
+  if (PROMO_BANNER.active && now <= new Date(PROMO_BANNER.endsAt).getTime()) {
+    return { text: PROMO_BANNER.text, code: PROMO_BANNER.code, ctaHref: PROMO_BANNER.ctaHref };
+  }
+  const b = PROMO_BULANAN;
+  if (b.code && now >= new Date(b.mulaiDari).getTime()) {
+    const wib = new Date(now + 7 * 3600 * 1000);
+    const tgl = wib.getUTCDate();
+    if (tgl >= b.hariMulai && tgl <= b.hariAkhir) {
+      return {
+        text: `Promo Awal Bulan: Diskon ${b.persen}% semua paket, ${b.hariMulai}–${b.hariAkhir} ${NAMA_BULAN[wib.getUTCMonth()]} ${wib.getUTCFullYear()}`,
+        code: b.code,
+        ctaHref: b.ctaHref,
+      };
+    }
+  }
+  return null;
 };
 
 export const PRICING_PLANS: PricingPlan[] = [

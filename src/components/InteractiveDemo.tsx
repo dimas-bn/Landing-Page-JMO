@@ -1,3 +1,4 @@
+import { tanggalLengkapDemo, periodeBulanDemo } from '../lib/tanggalDemo';
 import React, { useState } from 'react';
 import {
   BookOpen,
@@ -167,7 +168,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
                       Jurnal Mengajar Online
                     </span>
                     <h3 className="font-serif-heading text-lg sm:text-xl font-bold italic text-[#2C4E3B]">
-                      Senin, 24 Agustus 2026
+                      {tanggalLengkapDemo()}
                     </h3>
                   </div>
 
@@ -542,7 +543,7 @@ export const InteractiveDemo: React.FC<InteractiveDemoProps> = ({ onOpenProjecto
                 </div>
 
                 <div className="text-xs text-[#6E6252] mb-3">
-                  Periode: <strong className="text-[#1E2B22]">Agustus 2026</strong> · Total Tatap Muka: <strong className="text-[#1E2B22]">12 Pertemuan</strong>
+                  Periode: <strong className="text-[#1E2B22]">{periodeBulanDemo()}</strong> · Total Tatap Muka: <strong className="text-[#1E2B22]">12 Pertemuan</strong>
                 </div>
 
                 {/* Recap Table */}
