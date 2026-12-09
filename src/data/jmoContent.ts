@@ -13,7 +13,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     name: 'Trial 30 Hari',
     price: 'Gratis',
     period: 'selama 30 hari',
-    description: 'Coba gratis tanpa komitmen, untuk merasakan kemudahan mencatat Materi KBM dan Presensi.',
+    description: 'Coba gratis tanpa komitmen. Masa 30 hari baru dihitung sejak Anda mengisi jurnal pertama — jadi tidak terbuang selama masih setup.',
     features: [
       'Akses penuh semua fitur Jurnal Mengajar Online',
       'Kelola Kelas, Siswa, dan Jadwal, Tanpa Batas',
@@ -21,6 +21,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       'Akses Papan Poin online — Proyektor, dan HP',
       'Rekap Bulanan Otomatis, Siap Cetak',
       'Export Data ke format Excel / PDF',
+      'Cetak Jurnal Mengajar (PDF) — bukti dukung E-Kinerja',
     ],
     ctaText: 'Mulai Uji Coba Gratis',
     ctaLink: 'https://member.jurnalmengajar.web.id/',
@@ -110,7 +111,7 @@ export const FEATURE_HIGHLIGHTS: FeatureHighlight[] = [
       'Saran jadwal otomatis sesuai hari KBM berjalan',
       'Jam ke- fleksibel (misal jam 1-3 atau 7-8)',
       'Mata pelajaran otomatis terisi sesuai database kelas',
-      'Tombol 📋 Salin Materi & ⤢ Perbesar kotak catatan'
+      'Tombol 📋 Salin Materi, ⤢ Perbesar, & 🎙️ Rekam suara untuk isi materi'
     ],
     icon: 'BookOpen',
     badge: 'Isi KBM Harian'
@@ -147,12 +148,12 @@ export const FEATURE_HIGHLIGHTS: FeatureHighlight[] = [
     id: 'smart-setup',
     title: 'Setup Kilat: Puluhan Siswa Sekaligus',
     tagline: 'Hemat Waktu di Awal Semester',
-    description: 'Tidak perlu mengetik nama siswa satu persatu. Cukup copy daftar nama dari Excel, Word, atau Dapodik, lalu paste di kotak input massal.',
+    description: 'Tidak perlu mengetik nama siswa satu persatu. Cukup copy daftar nama dari Excel, Word, atau Dapodik lalu paste — atau upload langsung file Excel/CSV. Guru baru dipandu kartu 👋 "Mulai di sini".',
     points: [
-      'Otomatis mendeteksi nomor presensi & nama',
-      'Setup kelas & mata pelajaran dalam hitungan detik',
-      'Jadwal harian otomatis terintegrasi ke form pengisian',
-      'Bebas tambah, edit, atau sesuaikan kapan saja'
+      'Otomatis mendeteksi nomor presensi & nama dari paste atau file Excel/CSV',
+      'Kartu 👋 "Mulai di sini" + data contoh untuk mencoba tanpa repot',
+      'Duplikasi kelas paralel sekali klik, jadwal otomatis ke form pengisian',
+      'Nama kelas & mapel bisa diedit kapan saja jika salah ketik'
     ],
     icon: 'Users',
     badge: 'Setup Mudah'
@@ -180,7 +181,7 @@ export const FEATURE_HIGHLIGHTS: FeatureHighlight[] = [
       'Filter riwayat cepat berdasarkan nama kelas & tanggal',
       'Fungsi edit langsung jika ada salah input data absensi',
       'Fitur Trash / Sampah mencegah kehilangan data tak sengaja',
-      'Notifikasi pengingat jika ada jam mengajar yang terlewat'
+      'Pengingat via email otomatis jika jurnal hari itu belum diisi'
     ],
     icon: 'History',
     badge: 'Keamanan Data'
@@ -212,6 +213,48 @@ export const FEATURE_HIGHLIGHTS: FeatureHighlight[] = [
     ],
     icon: 'GraduationCap',
     badge: 'Bebas Hitung Manual'
+  },
+  {
+    id: 'cetak-jurnal',
+    title: 'Cetak Jurnal Mengajar Resmi (PDF)',
+    tagline: 'Bukti Dukung E-Kinerja, Sekali Klik',
+    description: 'Semua jurnal satu semester tersusun otomatis menjadi lembar "Jurnal Mengajar Guru" yang rapi — lengkap dengan identitas dan kolom tanda tangan. Tinggal cetak atau simpan sebagai PDF.',
+    points: [
+      'Tombol 🖨️ Cetak Jurnal Mengajar di tab Riwayat',
+      'Format resmi: identitas guru, tabel jurnal, & blok tanda tangan',
+      'Margin kiri lebih lebar, siap dijilid',
+      'Bisa dipakai sebagai bukti dukung E-Kinerja'
+    ],
+    icon: 'FileText',
+    badge: 'Baru · E-Kinerja'
+  },
+  {
+    id: 'backup-otomatis',
+    title: 'Data Aman dengan Backup Otomatis',
+    tagline: 'Salinan Data Dikirim ke Email Anda',
+    description: 'Selain tersimpan di cloud, salinan data Anda dikirim otomatis ke email — jadi Anda tetap punya cadangan sendiri tanpa harus ingat-ingat.',
+    points: [
+      'Rekap bulanan + lampiran Excel (Jurnal & Nilai) dikirim otomatis ke email',
+      'Tombol "Download Semua Data Saya" — backup lengkap satu file Excel',
+      'Arsip per semester & tahun ajaran, data aktif tetap ringan',
+      'Backup Excel dikirim ke email sebelum arsip lama dihapus permanen'
+    ],
+    icon: 'ShieldCheck',
+    badge: 'Keamanan Data'
+  },
+  {
+    id: 'nyaman-hp',
+    title: 'Nyaman Dipakai, Sesuai Selera Anda',
+    tagline: 'Atur Tampilan Sendiri, Sekali Klik',
+    description: 'Tampilan JMO bisa disesuaikan dengan kebiasaan Anda — terutama saat dipakai dari HP di sela jam mengajar.',
+    points: [
+      'Menu bisa dipindah ke bawah (⇅) agar mudah dijangkau jempol',
+      'Sematkan (⭐) tab yang paling sering dipakai ke paling depan',
+      'Atur ukuran huruf (A+ / A−) sesuai kenyamanan mata',
+      'Streak 🔥 pengisian jurnal & bagikan ringkasan kelas ke WhatsApp'
+    ],
+    icon: 'Smartphone',
+    badge: 'Ramah HP'
   }
 ];
 
@@ -294,6 +337,18 @@ export const FAQS: FAQItem[] = [
     answer: 'Bisa! Di tab Riwayat terdapat tombol "📥 Export Semua Data (Excel)". File cadangan akan langsung terunduh berisi seluruh riwayat tanggal, kelas, materi, presensi, keterangan, dan perolehan poin siswa.'
   },
   {
+    id: 'faq-10',
+    category: 'fitur',
+    question: 'Apakah jurnal di JMO bisa dipakai sebagai bukti dukung E-Kinerja?',
+    answer: 'Bisa. Di tab Riwayat ada tombol "🖨️ Cetak Jurnal Mengajar (PDF)" yang menyusun seluruh jurnal semester aktif menjadi lembar "Jurnal Mengajar Guru" lengkap dengan identitas dan kolom tanda tangan. Tinggal cetak atau simpan sebagai PDF, lalu unggah sebagai bukti dukung.'
+  },
+  {
+    id: 'faq-11',
+    category: 'pembelian',
+    question: 'Kapan masa Trial 30 hari mulai dihitung?',
+    answer: 'Sejak Anda mengisi jurnal pertama, bukan sejak mendaftar. Jadi waktu yang dipakai untuk setup kelas, siswa, dan jadwal tidak memotong masa trial Anda.'
+  },
+  {
     id: 'faq-6',
     category: 'pembelian',
     question: 'Bagaimana metode pembayaran dan proses aktivasi akun?',
@@ -347,7 +402,7 @@ export const COMPARISON_DATA = [
   {
     category: 'Laporan & Akreditasi',
     paper: 'Cari berkas fisik berlembar-lembar, sering ada halaman hilang',
-    jmo: 'Bisa langsung Cetak PDF rapi atau Ekspor seluruh data ke Excel',
+    jmo: 'Cetak Jurnal Mengajar PDF siap tanda tangan (bukti E-Kinerja), atau ekspor ke Excel',
     isWinner: true
   },
   {

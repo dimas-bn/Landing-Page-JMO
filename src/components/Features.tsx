@@ -9,7 +9,10 @@ import {
   Sparkles,
   Check,
   WifiOff,
-  GraduationCap
+  GraduationCap,
+  FileText,
+  ShieldCheck,
+  Smartphone
 } from 'lucide-react';
 import { FEATURE_HIGHLIGHTS } from '../data/jmoContent';
 
@@ -23,7 +26,10 @@ const ICON_MAP: Record<string, any> = {
   Sparkles,
   Check,
   WifiOff,
-  GraduationCap
+  GraduationCap,
+  FileText,
+  ShieldCheck,
+  Smartphone
 };
 
 export const Features: React.FC = () => {
