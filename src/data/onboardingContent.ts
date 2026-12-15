@@ -209,6 +209,7 @@ export const ONBOARDING_DETAILED = {
         'Perpanjangan saat paket berbayar masih aktif ditambahkan ke sisa masa aktif — tidak ada hari yang hangus.',
         'Paket: Trial (gratis, 30 hari), Bulanan (Rp20.000), Semester (Rp100.000), Tahunan (Rp150.000, paling banyak dipilih). Paket Lifetime untuk sementara ditiadakan sampai batas waktu yang belum ditentukan.',
         'Saat trial/paket habis, akses dikunci lewat overlay penuh layar yang mengarahkan ke halaman pembelian — bukan cuma peringatan, aplikasi benar-benar tidak bisa dipakai sampai diperpanjang.',
+        'Data disimpan 1 bulan setelah masa aktif berakhir. Diperpanjang dalam masa itu, semua data utuh; jika tidak, data dihapus permanen (akun login tetap ada). Email pengingat beserta salinan Excel dikirim sebelum penghapusan.',
         '**Program Partner (afiliasi)** — khusus pengguna Paket Tahunan: dapat link referral sendiri, dan komisi tiap ada guru lain yang berlangganan Paket Tahunan lewat link tersebut.',
       ],
     },

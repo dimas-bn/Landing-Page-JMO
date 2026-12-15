@@ -409,6 +409,12 @@ export const FAQS: FAQItem[] = [
     category: 'pembelian',
     question: 'Kalau saya beli paket baru sebelum paket lama habis, sisa harinya hangus?',
     answer: 'Tidak. Selama paket berbayar Anda masih aktif, masa aktif pembelian baru ditambahkan ke sisa masa aktif yang ada — jadi aman memperpanjang kapan saja. Khusus masa Trial, paket berbayar dihitung mulai dari tanggal pembayaran.'
+  },
+  {
+    id: 'faq-12',
+    category: 'pembelian',
+    question: 'Kalau masa aktif saya habis dan belum sempat memperpanjang, data saya bagaimana?',
+    answer: 'Akses dikunci, tetapi data tidak langsung dihapus. Data Anda disimpan 1 bulan setelah masa aktif berakhir. Selama itu, begitu Anda memperpanjang dan pembayaran terkonfirmasi, semua jurnal, absensi, nilai, kelas, dan siswa kembali utuh. Jika sampai batas itu belum diperpanjang, data dihapus permanen (akun login tetap ada). Sekitar 7 hari dan 1 hari sebelumnya, kami kirim email pengingat beserta salinan data dalam bentuk Excel.'
   }
 ];
 
