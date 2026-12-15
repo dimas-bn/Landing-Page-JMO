@@ -278,7 +278,8 @@ export const FEATURE_HIGHLIGHTS: FeatureHighlight[] = [
       'Rekap bulanan + lampiran Excel (Jurnal & Nilai) dikirim otomatis ke email',
       'Tombol "Download Semua Data Saya" — backup lengkap satu file Excel',
       'Arsip per semester & tahun ajaran, data aktif tetap ringan',
-      'Backup Excel dikirim ke email sebelum arsip lama dihapus permanen'
+      'Backup Excel dikirim ke email sebelum arsip lama dihapus permanen',
+      'Masa aktif habis? Data tetap disimpan 1 bulan, dan utuh kembali begitu Anda memperpanjang'
     ],
     icon: 'ShieldCheck',
     badge: 'Keamanan Data'
