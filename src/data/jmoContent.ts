@@ -205,7 +205,9 @@ export const FEATURE_HIGHLIGHTS: FeatureHighlight[] = [
       'Tabel rekap rapi berstandar administrasi sekolah',
       'Tombol Cetak langsung yang diformat rapi untuk kertas A4 / F4',
       'Simpan langsung sebagai file PDF',
-      'Export semua data ke format Excel sebagai backup'
+      'Export semua data ke format Excel sebagai backup',
+      'Rekap kehadiran dan poin per kelas dari bulan ke bulan (hingga 12 bulan), cetak A4 lanskap atau Excel',
+      'Rekap Siap Lapor: satu file Excel berisi ringkasan semua kelas, daftar materi, dan rekap per siswa untuk satu bulan'
     ],
     icon: 'Printer',
     badge: 'Laporan Otomatis'
@@ -219,7 +221,7 @@ export const FEATURE_HIGHLIGHTS: FeatureHighlight[] = [
       'Filter riwayat cepat berdasarkan nama kelas & tanggal',
       'Fungsi edit langsung jika ada salah input data absensi',
       'Fitur Trash / Sampah mencegah kehilangan data tak sengaja',
-      'Pengingat via email otomatis jika jurnal hari itu belum diisi'
+      'Pengingat via email otomatis jika jurnal hari itu belum diisi, lengkap dengan sesi 7 hari terakhir yang tertinggal'
     ],
     icon: 'History',
     badge: 'Keamanan Data'
@@ -247,7 +249,8 @@ export const FEATURE_HIGHLIGHTS: FeatureHighlight[] = [
       'Input massal nilai via paste teks atau upload Excel/CSV',
       'Pewarnaan otomatis: merah (di bawah KKM), hijau (istimewa)',
       'Susun sendiri Rumus Nilai Rapor dari kolom-kolom penilaian',
-      'Grafik tren nilai per siswa dari waktu ke waktu'
+      'Grafik tren nilai per siswa dari waktu ke waktu',
+      'Ketuntasan & Remedial: lihat siapa di bawah KKM dan siapa layak pengayaan, lalu cetak daftarnya'
     ],
     icon: 'GraduationCap',
     badge: 'Bebas Hitung Manual'
