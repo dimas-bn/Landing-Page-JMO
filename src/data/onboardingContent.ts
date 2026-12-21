@@ -234,7 +234,7 @@ export const ONBOARDING_DETAILED = {
       number: '16',
       title: 'Pengingat & Backup via Email',
       points: [
-        'Pengingat email otomatis sore hari (Senin–Sabtu) jika ada jurnal hari itu yang belum diisi.',
+        'Pengingat email otomatis sore hari (Senin–Sabtu) jika ada jurnal hari itu yang belum diisi. Hari libur yang Anda tandai di kalender (atau libur nasional) tidak ditagih dan tidak memutus streak.',
         'Rekap bulanan dikirim otomatis ke email, lengkap dengan lampiran Excel (Jurnal & Nilai).',
         'Sebelum data arsip lama dihapus permanen, backup Excel-nya dikirim dulu ke email.',
       ],

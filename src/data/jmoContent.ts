@@ -221,7 +221,7 @@ export const FEATURE_HIGHLIGHTS: FeatureHighlight[] = [
       'Filter riwayat cepat berdasarkan nama kelas & tanggal',
       'Fungsi edit langsung jika ada salah input data absensi',
       'Fitur Trash / Sampah mencegah kehilangan data tak sengaja',
-      'Pengingat via email otomatis jika jurnal hari itu belum diisi, lengkap dengan sesi 7 hari terakhir yang tertinggal'
+      'Pengingat via email otomatis jika jurnal hari itu belum diisi, lengkap dengan sesi 7 hari terakhir yang tertinggal. Hari libur (nasional, cuti bersama, atau libur yang Anda tandai di kalender) tidak ditagih'
     ],
     icon: 'History',
     badge: 'Keamanan Data'
